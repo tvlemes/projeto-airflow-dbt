@@ -19,7 +19,7 @@ Este repositório implementa uma arquitetura de **ETL moderna** usando Airflow p
 * **Spark** lê arquivos CSV da pasta storage/ e grava em formato Parquet no **MinIO** (s3a://bronze/...);
 * **MinIO** funciona como **Data Lake**, armazenando dados brutos e processados;
 * **PostgreSQL** recebe os dados tratados para análises e dashboards.
-* **dbt** organiza a modelagem de dados na arquitetura medalhão: **Bronze** - limpeza e normalização das tabelas brutas, **Siver** - aplicação de regras de negócio, **Gold** - views finais para consumo por ferramentas de BI.
+* **dbt** organiza a modelagem de dados na arquitetura medalhão: **Bronze** - são os dados na sua forma bruta, sem normalização, **Siver** - combina tabelas e aplica lógica de negócio, **Gold** - é os dados enriquecidos para criação de views para visualização, views finais para consumo por ferramentas de BI.
 
 ---
 
@@ -51,7 +51,7 @@ docker-compose up -d
 
 ## 🧠 dbt – Modelagem de Dados
 
-### Estrutura de Models:
+### Estrutura dos Models:
 * bronze/ → são os dados na sua forma bruta, sem normalização.
 * silver/ → combina tabelas e aplica lógica de negócio.
 * gold/   → é os dados enriquecidos para criação de views para visualização (ex.: vw_funcionarios_regioes).
@@ -92,4 +92,4 @@ Nesta mesma pasta contém mais comandos.\
 👤 Autor: Thiago Vilarinho Lemes <br>
 🏠 Home: https://thiagolemes.netlify.app/ \
 🔗 LinkedIn <a href="https://www.linkedin.com/in/thiago-v-lemes-b1232727" target="_blank">Thiago Lemes</a><br>
-✉️ e-mail:contatothiagolemes@gmail.com | lemes_vilarinho@yahoo.com.br
+📄 e-mail:contatothiagolemes@gmail.com | lemes_vilarinho@yahoo.com.br
