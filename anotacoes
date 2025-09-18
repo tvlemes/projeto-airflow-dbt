@@ -1,7 +1,7 @@
 Trabalhando com Docker
 ---------------------------------------------------------------------------------
 * Criando imagem Dockerfile:
-docker build -t thiago/airflow:2.11.0 .
+docker build -t thiago/airflow:2.11.1 .
 
 * Criando o container
 docker-compose -f docker-compose.yml up -d

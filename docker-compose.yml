@@ -78,7 +78,7 @@ services:
 
 # AIRFLOW WEBSERVER
   airflow:
-      image: thiago/airflow:2.11.0
+      image: thiago/airflow:2.11.1
       restart: always
       container_name: airflow
       hostname: airflow

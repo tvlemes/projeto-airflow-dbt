@@ -7,6 +7,8 @@ from airflow.operators.empty import EmptyOperator  # substitui DummyOperator no 
 from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
 import pendulum
 
+# Caso não encontre o Java
+# os.environ["JAVA_HOME"] = Variable.get('JAVA_HOME')
 
 default_args = {
     'owner': 'Thiago',
@@ -27,12 +29,12 @@ with DAG(
     upload_files = SparkSubmitOperator(
         task_id='upload_files_s3',
         conn_id='spark_local',
-        application='/usr/local/airflow/dags/spark_scripts/upload_files_s3.py',
-        jars='/usr/local/airflow/jars/aws-java-sdk-dynamodb-1.11.534.jar,\
-                                /usr/local/airflow/jars/aws-java-sdk-core-1.11.534.jar,\
-                                /usr/local/airflow/jars/aws-java-sdk-s3-1.11.534.jar,\
-                                /usr/local/airflow/jars/hadoop-aws-3.2.2.jar,\
-                                /usr/local/airflow/jars/postgresql-42.3.3.jar'.replace(' ', ''),
+        application='/usr/local/airflow/dags/spark_scripts/move_s3_boto.py',
+        # jars='/usr/local/airflow/jars/aws-java-sdk-dynamodb-1.11.534.jar,\
+        #                         /usr/local/airflow/jars/aws-java-sdk-core-1.11.534.jar,\
+        #                         /usr/local/airflow/jars/aws-java-sdk-s3-1.11.534.jar,\
+        #                         /usr/local/airflow/jars/hadoop-aws-3.2.2.jar,\
+        #                         /usr/local/airflow/jars/postgresql-42.3.3.jar'.replace(' ', ''),
         dag=dag
     )
 

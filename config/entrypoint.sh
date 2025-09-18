@@ -5,9 +5,9 @@ AIRFLOW_HOME="/usr/local/airflow"
 export AIRFLOW_HOME
 
 echo "==> Inicializando banco de dados do Airflow..."
-airflow db init
+airflow db migrate #init
 airflow db reset -y
-airflow db init
+airflow db migrate #init
 
 echo "==> Criando usuário admin..."
 airflow users create \
