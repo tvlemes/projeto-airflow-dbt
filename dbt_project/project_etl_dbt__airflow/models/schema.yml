@@ -1,0 +1,54 @@
+sources:
+  - name: public
+    description: "Fonte de dados bruta"
+    schema: public
+    tables:
+      - name: cliente
+        description: "Tabela de clientes"
+      - name: fornecedor
+        description: "Tabela de fornecedores"
+      - name: produto
+        description: "Tabela de produtos"
+      - name: venda
+        description: "Tabela de vendas"
+      - name: regiao
+        description: "Tabela de reagiao"
+
+models:
+  # Camada Bronze
+  - name: cliente
+    description: "Camada Bronze - clientes"  
+    columns:
+      - name: cliente_id
+        tests: [not_null, unique]
+      - name: email
+        tests: [not_null]
+  - name: fornecedor
+    description: "Camada Bronze - fornecedores"    
+    columns:
+      - name: fornecedor_id
+        tests: [not_null, unique]
+  - name: produto
+    description: "Camada Bronze - produtos"
+    columns:
+      - name: produto_id
+        tests: [not_null, unique]
+      - name: nome
+        tests: [not_null]
+  - name: venda
+    description: "Camada Bronze - vendas"
+    columns:
+      - name: venda_id
+        tests: [not_null, unique]
+      - name: cliente_id
+        tests:
+          - relationships:
+              to: ref('raw_clientes')
+              field: cliente_id
+  - name: regiao
+    description: "Camada Bronze - regiao"
+    columns:
+      - name: id_regiao
+        tests: [not_null, unique]
+      - name: nome_regiao
+        tests: [not_null]

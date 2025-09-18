@@ -1,0 +1,52 @@
+Trabalhando com Docker
+---------------------------------------------------------------------------------
+* Criando imagem Dockerfile:
+docker build -t thiago/airflow:2.11.0 .
+
+* Criando o container
+docker-compose -f docker-compose.yml up -d
+
+* Acessando o Docker:
+docker exec -it airflow bash
+
+* Novas configurações do Airflow
+---------------------------------------------------------------------------------
+* No airflow.cnf altere
+[webserver] para [fab]
+[kubernetes] para [kubernetes_executor]
+
+[scheduler]                             para        [scheduler]
+deactivate_stale_dags_interval = 30                 parsing_cleanup_interval = 30
+
+[metrics]   Adicione      timer_unit_consistency = True
+
+* Adicione no docker-compose.yml # REDIS - PARA PRODUÇÃO
+redis:
+  image: redis:7-alpine
+  ports:
+    - "6379:6379"
+
+* Adicione no airflow.cnf # REDIS - PARA PRODUÇÃO
+[fab]
+rate_limit_storage_uri = redis://redis:6379/0
+---------------------------------------------------------------------------------
+
+
+*** SEMPRE QUE FOR SUBIR NOVAMENTE O AIRFLOW DELETAR A PASTA LOCAL
+
+
+Troubleshooting (Erros Comuns)
+---------------------------------------------------------------------------------
+Teste se o banco de dados inicializou corretamente
+airflow db check
+
+Se ele acusar que está faltando revisão/migração, faça:
+airflow db reset   # ⚠️ apaga histórico, use só em dev
+airflow db init
+
+Reinicie todos os containers
+docker-compose down
+docker-compose up -d
+
+
+

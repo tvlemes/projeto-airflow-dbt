@@ -1,0 +1,11 @@
+apache-airflow-providers-apache-spark
+apache-airflow[amazon]
+pyspark
+delta-spark
+pandas
+psycopg2-binary
+boto3
+protobuf>=5.26.1,<6.0
+grpcio-status==1.71.0
+opentelemetry-proto==1.33.1
+dbt-postgres==1.9.1

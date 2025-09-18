@@ -1,0 +1,19 @@
+project_etl_dbt__airflow:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: <nome_host>
+      user: <nome_usuário>
+      password: <senha_postgres>
+      port: 5432
+      dbname: <nome_banco_dados>
+      schema: dev
+    prod:
+      type: postgres
+      host: <nome_host>
+      user: <nome_usuário>
+      password: <senha_postgres>
+      port: 5432
+      dbname: <nome_banco_dados>
+      schema: prod

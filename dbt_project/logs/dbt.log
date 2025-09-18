@@ -1,0 +1,421 @@
+[0m18:07:13.032774 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fa20c3c8c20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fa20de83a70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fa20cb2f980>]}
+
+
+============================== 18:07:13.044735 | d193ce85-e222-487d-95e1-0cb58645853c ==============================
+[0m18:07:13.044735 [info ] [MainThread]: Running with dbt=1.10.8
+[0m18:07:13.046310 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'debug': 'False', 'fail_fast': 'False', 'log_path': 'logs', 'version_check': 'True', 'profiles_dir': '/home/airflow/.dbt', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'introspect': 'True', 'log_format': 'default', 'invocation_command': 'dbt init project_etl_dbt__airflow', 'target_path': 'None', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m18:07:13.066289 [info ] [MainThread]: Creating dbt configuration folder at /home/airflow/.dbt
+[0m18:07:13.077200 [debug] [MainThread]: Starter project path: /home/airflow/.local/lib/python3.12/site-packages/dbt/include/starter_project
+[0m18:07:13.364784 [info ] [MainThread]: 
+Your new dbt project "project_etl_dbt__airflow" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m18:07:13.366671 [info ] [MainThread]: Setting up your profile.
+[0m18:09:03.013630 [info ] [MainThread]: Profile project_etl_dbt__airflow written to /home/airflow/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m18:09:03.022834 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 110.077835, "process_in_blocks": "720", "process_kernel_time": 0.207768, "process_mem_max_rss": "110056", "process_out_blocks": "8", "process_user_time": 2.621121}
+[0m18:09:03.024231 [debug] [MainThread]: Command `dbt init` succeeded at 18:09:03.023945 after 110.09 seconds
+[0m18:09:03.025844 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fa20bb72750>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fa20e6e0cb0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fa20ba05490>]}
+[0m18:09:03.028500 [debug] [MainThread]: Flushing usage events
+[0m18:09:03.897723 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:13:17.509867 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f3867f8fc80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f38678fab40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f38689a1850>]}
+
+
+============================== 18:13:17.520019 | 4a994c7e-f262-4c40-b379-20a460bec6a4 ==============================
+[0m18:13:17.520019 [info ] [MainThread]: Running with dbt=1.10.8
+[0m18:13:17.521818 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/home/airflow/.dbt', 'version_check': 'True', 'debug': 'False', 'log_path': 'logs', 'fail_fast': 'False', 'warn_error': 'None', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'invocation_command': 'dbt debug', 'static_parser': 'True', 'log_format': 'default', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m18:13:17.553125 [info ] [MainThread]: dbt version: 1.10.8
+[0m18:13:17.555466 [info ] [MainThread]: python version: 3.12.10
+[0m18:13:17.556612 [info ] [MainThread]: python path: /home/airflow/.local/bin/python
+[0m18:13:17.558903 [info ] [MainThread]: os info: Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.36
+[0m18:13:17.643016 [info ] [MainThread]: Using profiles dir at /home/airflow/.dbt
+[0m18:13:17.644182 [info ] [MainThread]: Using profiles.yml file at /home/airflow/.dbt/profiles.yml
+[0m18:13:17.645321 [info ] [MainThread]: Using dbt_project.yml file at /usr/local/airflow/dbt/dbt_project.yml
+[0m18:13:17.647665 [info ] [MainThread]: adapter type: postgres
+[0m18:13:17.648613 [info ] [MainThread]: adapter version: 1.9.1
+[0m18:13:17.649945 [info ] [MainThread]: Configuration:
+[0m18:13:17.651178 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m18:13:17.652247 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m18:13:17.653200 [info ] [MainThread]: Required dependencies:
+[0m18:13:17.654403 [debug] [MainThread]: Executing "git --help"
+[0m18:13:17.657061 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m18:13:17.658069 [info ] [MainThread]: Connection:
+[0m18:13:17.658995 [info ] [MainThread]:   host: airflow
+[0m18:13:17.660224 [info ] [MainThread]:   port: 5432
+[0m18:13:17.661233 [info ] [MainThread]:   user: dev
+[0m18:13:17.662518 [info ] [MainThread]:   database: airflow_dbt
+[0m18:13:17.663535 [info ] [MainThread]:   schema: public
+[0m18:13:17.664639 [info ] [MainThread]:   connect_timeout: 10
+[0m18:13:17.665952 [info ] [MainThread]:   role: None
+[0m18:13:17.667088 [info ] [MainThread]:   search_path: None
+[0m18:13:17.668040 [info ] [MainThread]:   keepalives_idle: 0
+[0m18:13:17.669163 [info ] [MainThread]:   sslmode: None
+[0m18:13:17.670052 [info ] [MainThread]:   sslcert: None
+[0m18:13:17.671748 [info ] [MainThread]:   sslkey: None
+[0m18:13:17.673048 [info ] [MainThread]:   sslrootcert: None
+[0m18:13:17.674504 [info ] [MainThread]:   application_name: dbt
+[0m18:13:17.675706 [info ] [MainThread]:   retries: 1
+[0m18:13:17.677045 [info ] [MainThread]: Registered adapter: postgres=1.9.1
+[0m18:13:17.792044 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m18:13:17.857210 [debug] [MainThread]: Using postgres connection "debug"
+[0m18:13:17.858609 [debug] [MainThread]: On debug: select 1 as id
+[0m18:13:17.859994 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m18:13:17.862181 [debug] [MainThread]: Postgres adapter: Got a retryable error when attempting to open a postgres connection.
+1 attempts remaining. Retrying in 0 seconds.
+Error:
+connection to server at "airflow" (172.18.0.5), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+[0m18:13:17.864089 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m18:13:17.865539 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m18:13:17.866943 [debug] [MainThread]: On debug: No close available on handle
+[0m18:13:17.868288 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m18:13:17.870299 [info ] [MainThread]: [31m3 checks failed:[0m
+[0m18:13:17.872581 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </usr/local/airflow/dbt/dbt_project.yml> not found
+
+[0m18:13:17.874540 [info ] [MainThread]: Error from git --help: User does not have permissions for this command: "git"
+
+[0m18:13:17.876104 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  connection to server at "airflow" (172.18.0.5), port 5432 failed: Connection refused
+  	Is the server running on that host and accepting TCP/IP connections?
+  
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m18:13:17.879062 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.44784328, "process_in_blocks": "2392", "process_kernel_time": 0.318983, "process_mem_max_rss": "115676", "process_out_blocks": "8", "process_user_time": 2.781136}
+[0m18:13:17.880470 [debug] [MainThread]: Command `dbt debug` failed at 18:13:17.880257 after 0.45 seconds
+[0m18:13:17.881587 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m18:13:17.883108 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f38661275f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f38680f7c20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f38680f5fa0>]}
+[0m18:13:17.885009 [debug] [MainThread]: Flushing usage events
+[0m18:13:18.663276 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:13:35.110821 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fcce3a57950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fcce410c9e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fcce3a567e0>]}
+
+
+============================== 18:13:35.121332 | 6700a337-4789-49b9-beb7-680ba9813525 ==============================
+[0m18:13:35.121332 [info ] [MainThread]: Running with dbt=1.10.8
+[0m18:13:35.123161 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'version_check': 'True', 'fail_fast': 'False', 'log_path': 'logs', 'debug': 'False', 'profiles_dir': '/home/airflow/.dbt', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'log_format': 'default', 'static_parser': 'True', 'invocation_command': 'dbt debug', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m18:13:35.135044 [info ] [MainThread]: dbt version: 1.10.8
+[0m18:13:35.136351 [info ] [MainThread]: python version: 3.12.10
+[0m18:13:35.137611 [info ] [MainThread]: python path: /home/airflow/.local/bin/python
+[0m18:13:35.138853 [info ] [MainThread]: os info: Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.36
+[0m18:13:35.212669 [info ] [MainThread]: Using profiles dir at /home/airflow/.dbt
+[0m18:13:35.213816 [info ] [MainThread]: Using profiles.yml file at /home/airflow/.dbt/profiles.yml
+[0m18:13:35.214751 [info ] [MainThread]: Using dbt_project.yml file at /usr/local/airflow/dbt/dbt_project.yml
+[0m18:13:35.217485 [info ] [MainThread]: adapter type: postgres
+[0m18:13:35.218928 [info ] [MainThread]: adapter version: 1.9.1
+[0m18:13:35.220167 [info ] [MainThread]: Configuration:
+[0m18:13:35.221645 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m18:13:35.222736 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m18:13:35.223775 [info ] [MainThread]: Required dependencies:
+[0m18:13:35.224979 [debug] [MainThread]: Executing "git --help"
+[0m18:13:35.227533 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m18:13:35.228854 [info ] [MainThread]: Connection:
+[0m18:13:35.230068 [info ] [MainThread]:   host: airflow
+[0m18:13:35.230970 [info ] [MainThread]:   port: 5432
+[0m18:13:35.231979 [info ] [MainThread]:   user: dev
+[0m18:13:35.233144 [info ] [MainThread]:   database: airflow_dbt
+[0m18:13:35.234827 [info ] [MainThread]:   schema: public
+[0m18:13:35.235784 [info ] [MainThread]:   connect_timeout: 10
+[0m18:13:35.236856 [info ] [MainThread]:   role: None
+[0m18:13:35.238058 [info ] [MainThread]:   search_path: None
+[0m18:13:35.239233 [info ] [MainThread]:   keepalives_idle: 0
+[0m18:13:35.240545 [info ] [MainThread]:   sslmode: None
+[0m18:13:35.241829 [info ] [MainThread]:   sslcert: None
+[0m18:13:35.243506 [info ] [MainThread]:   sslkey: None
+[0m18:13:35.244668 [info ] [MainThread]:   sslrootcert: None
+[0m18:13:35.245877 [info ] [MainThread]:   application_name: dbt
+[0m18:13:35.246830 [info ] [MainThread]:   retries: 1
+[0m18:13:35.248317 [info ] [MainThread]: Registered adapter: postgres=1.9.1
+[0m18:13:35.340053 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m18:13:35.371726 [debug] [MainThread]: Using postgres connection "debug"
+[0m18:13:35.372884 [debug] [MainThread]: On debug: select 1 as id
+[0m18:13:35.374130 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m18:13:35.376070 [debug] [MainThread]: Postgres adapter: Got a retryable error when attempting to open a postgres connection.
+1 attempts remaining. Retrying in 0 seconds.
+Error:
+connection to server at "airflow" (172.18.0.5), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+[0m18:13:35.378297 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m18:13:35.379634 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m18:13:35.381015 [debug] [MainThread]: On debug: No close available on handle
+[0m18:13:35.382235 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m18:13:35.383395 [info ] [MainThread]: [31m3 checks failed:[0m
+[0m18:13:35.384667 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </usr/local/airflow/dbt/dbt_project.yml> not found
+
+[0m18:13:35.386354 [info ] [MainThread]: Error from git --help: User does not have permissions for this command: "git"
+
+[0m18:13:35.387747 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  connection to server at "airflow" (172.18.0.5), port 5432 failed: Connection refused
+  	Is the server running on that host and accepting TCP/IP connections?
+  
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m18:13:35.390019 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.37325257, "process_in_blocks": "0", "process_kernel_time": 0.178722, "process_mem_max_rss": "115672", "process_out_blocks": "0", "process_user_time": 2.8397}
+[0m18:13:35.391504 [debug] [MainThread]: Command `dbt debug` failed at 18:13:35.391205 after 0.37 seconds
+[0m18:13:35.392719 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m18:13:35.394723 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fcce2b37920>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fcce29a0e30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fcce3488da0>]}
+[0m18:13:35.397552 [debug] [MainThread]: Flushing usage events
+[0m18:13:36.108137 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:15:18.670509 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f69c261e7e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f69c3c8ea80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f69c22e63f0>]}
+
+
+============================== 18:15:18.679607 | c40f8593-6e1a-4eaf-8c3e-1bdeb2d2df43 ==============================
+[0m18:15:18.679607 [info ] [MainThread]: Running with dbt=1.10.8
+[0m18:15:18.681041 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'version_check': 'True', 'fail_fast': 'False', 'log_path': 'logs', 'debug': 'False', 'profiles_dir': '/home/airflow/.dbt', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'invocation_command': 'dbt debug', 'introspect': 'True', 'log_format': 'default', 'target_path': 'None', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m18:15:18.692067 [info ] [MainThread]: dbt version: 1.10.8
+[0m18:15:18.693439 [info ] [MainThread]: python version: 3.12.10
+[0m18:15:18.694781 [info ] [MainThread]: python path: /home/airflow/.local/bin/python
+[0m18:15:18.697338 [info ] [MainThread]: os info: Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.36
+[0m18:15:18.766138 [info ] [MainThread]: Using profiles dir at /home/airflow/.dbt
+[0m18:15:18.767373 [info ] [MainThread]: Using profiles.yml file at /home/airflow/.dbt/profiles.yml
+[0m18:15:18.768762 [info ] [MainThread]: Using dbt_project.yml file at /usr/local/airflow/dbt/dbt_project.yml
+[0m18:15:18.769839 [info ] [MainThread]: adapter type: postgres
+[0m18:15:18.770934 [info ] [MainThread]: adapter version: 1.9.1
+[0m18:15:18.772415 [info ] [MainThread]: Configuration:
+[0m18:15:18.773433 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m18:15:18.774428 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m18:15:18.775816 [info ] [MainThread]: Required dependencies:
+[0m18:15:18.776996 [debug] [MainThread]: Executing "git --help"
+[0m18:15:18.779601 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m18:15:18.781022 [info ] [MainThread]: Connection:
+[0m18:15:18.782607 [info ] [MainThread]:   host: airflow
+[0m18:15:18.784342 [info ] [MainThread]:   port: 5432
+[0m18:15:18.785342 [info ] [MainThread]:   user: dev
+[0m18:15:18.786438 [info ] [MainThread]:   database: airflow_dbt
+[0m18:15:18.787414 [info ] [MainThread]:   schema: public
+[0m18:15:18.788998 [info ] [MainThread]:   connect_timeout: 10
+[0m18:15:18.790780 [info ] [MainThread]:   role: None
+[0m18:15:18.792167 [info ] [MainThread]:   search_path: None
+[0m18:15:18.793706 [info ] [MainThread]:   keepalives_idle: 0
+[0m18:15:18.794835 [info ] [MainThread]:   sslmode: None
+[0m18:15:18.795895 [info ] [MainThread]:   sslcert: None
+[0m18:15:18.796808 [info ] [MainThread]:   sslkey: None
+[0m18:15:18.797655 [info ] [MainThread]:   sslrootcert: None
+[0m18:15:18.798855 [info ] [MainThread]:   application_name: dbt
+[0m18:15:18.800087 [info ] [MainThread]:   retries: 1
+[0m18:15:18.801341 [info ] [MainThread]: Registered adapter: postgres=1.9.1
+[0m18:15:18.884907 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m18:15:18.916661 [debug] [MainThread]: Using postgres connection "debug"
+[0m18:15:18.917842 [debug] [MainThread]: On debug: select 1 as id
+[0m18:15:18.919101 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m18:15:18.921021 [debug] [MainThread]: Postgres adapter: Got a retryable error when attempting to open a postgres connection.
+1 attempts remaining. Retrying in 0 seconds.
+Error:
+connection to server at "airflow" (172.18.0.5), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+[0m18:15:18.923073 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m18:15:18.924273 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m18:15:18.925409 [debug] [MainThread]: On debug: No close available on handle
+[0m18:15:18.926398 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m18:15:18.927746 [info ] [MainThread]: [31m3 checks failed:[0m
+[0m18:15:18.929911 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </usr/local/airflow/dbt/dbt_project.yml> not found
+
+[0m18:15:18.931356 [info ] [MainThread]: Error from git --help: User does not have permissions for this command: "git"
+
+[0m18:15:18.932924 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  connection to server at "airflow" (172.18.0.5), port 5432 failed: Connection refused
+  	Is the server running on that host and accepting TCP/IP connections?
+  
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m18:15:18.937852 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.3430278, "process_in_blocks": "0", "process_kernel_time": 0.118883, "process_mem_max_rss": "115740", "process_out_blocks": "0", "process_user_time": 2.764046}
+[0m18:15:18.939831 [debug] [MainThread]: Command `dbt debug` failed at 18:15:18.939390 after 0.35 seconds
+[0m18:15:18.941380 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m18:15:18.943088 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f69c2691310>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f69c19e69c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f69c19e6c90>]}
+[0m18:15:18.944858 [debug] [MainThread]: Flushing usage events
+[0m18:15:19.722505 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:16:23.351579 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4601ff1670>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4603e55010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4601774740>]}
+
+
+============================== 18:16:23.361226 | b15b6c82-95be-456c-822a-348f586244ae ==============================
+[0m18:16:23.361226 [info ] [MainThread]: Running with dbt=1.10.8
+[0m18:16:23.363053 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/home/airflow/.dbt', 'fail_fast': 'False', 'debug': 'False', 'log_path': 'logs', 'warn_error': 'None', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'log_format': 'default', 'introspect': 'True', 'target_path': 'None', 'invocation_command': 'dbt debug', 'send_anonymous_usage_stats': 'True'}
+[0m18:16:23.373653 [info ] [MainThread]: dbt version: 1.10.8
+[0m18:16:23.374952 [info ] [MainThread]: python version: 3.12.10
+[0m18:16:23.379086 [info ] [MainThread]: python path: /home/airflow/.local/bin/python
+[0m18:16:23.382103 [info ] [MainThread]: os info: Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.36
+[0m18:16:23.451631 [info ] [MainThread]: Using profiles dir at /home/airflow/.dbt
+[0m18:16:23.452886 [info ] [MainThread]: Using profiles.yml file at /home/airflow/.dbt/profiles.yml
+[0m18:16:23.454089 [info ] [MainThread]: Using dbt_project.yml file at /usr/local/airflow/dbt/dbt_project.yml
+[0m18:16:23.455344 [info ] [MainThread]: adapter type: postgres
+[0m18:16:23.456443 [info ] [MainThread]: adapter version: 1.9.1
+[0m18:16:23.458150 [info ] [MainThread]: Configuration:
+[0m18:16:23.459249 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m18:16:23.460154 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m18:16:23.461571 [info ] [MainThread]: Required dependencies:
+[0m18:16:23.463525 [debug] [MainThread]: Executing "git --help"
+[0m18:16:23.466267 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m18:16:23.467397 [info ] [MainThread]: Connection:
+[0m18:16:23.468541 [info ] [MainThread]:   host: airflow
+[0m18:16:23.469788 [info ] [MainThread]:   port: 5432
+[0m18:16:23.471023 [info ] [MainThread]:   user: dev
+[0m18:16:23.472327 [info ] [MainThread]:   database: airflow_dbt
+[0m18:16:23.474141 [info ] [MainThread]:   schema: public
+[0m18:16:23.475559 [info ] [MainThread]:   connect_timeout: 10
+[0m18:16:23.476899 [info ] [MainThread]:   role: None
+[0m18:16:23.477957 [info ] [MainThread]:   search_path: None
+[0m18:16:23.479223 [info ] [MainThread]:   keepalives_idle: 0
+[0m18:16:23.480308 [info ] [MainThread]:   sslmode: None
+[0m18:16:23.481386 [info ] [MainThread]:   sslcert: None
+[0m18:16:23.482508 [info ] [MainThread]:   sslkey: None
+[0m18:16:23.483524 [info ] [MainThread]:   sslrootcert: None
+[0m18:16:23.484530 [info ] [MainThread]:   application_name: dbt
+[0m18:16:23.485645 [info ] [MainThread]:   retries: 1
+[0m18:16:23.486959 [info ] [MainThread]: Registered adapter: postgres=1.9.1
+[0m18:16:23.572516 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m18:16:23.604946 [debug] [MainThread]: Using postgres connection "debug"
+[0m18:16:23.606194 [debug] [MainThread]: On debug: select 1 as id
+[0m18:16:23.607502 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m18:16:23.611883 [debug] [MainThread]: Postgres adapter: Got a retryable error when attempting to open a postgres connection.
+1 attempts remaining. Retrying in 0 seconds.
+Error:
+connection to server at "airflow" (172.18.0.5), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+[0m18:16:23.628662 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m18:16:23.629662 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m18:16:23.630549 [debug] [MainThread]: On debug: No close available on handle
+[0m18:16:23.631495 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m18:16:23.632691 [info ] [MainThread]: [31m3 checks failed:[0m
+[0m18:16:23.634084 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </usr/local/airflow/dbt/dbt_project.yml> not found
+
+[0m18:16:23.635487 [info ] [MainThread]: Error from git --help: User does not have permissions for this command: "git"
+
+[0m18:16:23.637143 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  connection to server at "airflow" (172.18.0.5), port 5432 failed: Connection refused
+  	Is the server running on that host and accepting TCP/IP connections?
+  
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m18:16:23.639334 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.3658168, "process_in_blocks": "0", "process_kernel_time": 0.189448, "process_mem_max_rss": "115704", "process_out_blocks": "0", "process_user_time": 2.582477}
+[0m18:16:23.640728 [debug] [MainThread]: Command `dbt debug` failed at 18:16:23.640477 after 0.37 seconds
+[0m18:16:23.642045 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m18:16:23.643255 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f46018ff620>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f460071d100>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f46011c2510>]}
+[0m18:16:23.644938 [debug] [MainThread]: Flushing usage events
+[0m18:16:24.421651 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:18:23.696900 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f0c38ee37a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f0c3716f740>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f0c36b0ab40>]}
+
+
+============================== 18:18:23.707232 | c1430079-bea8-4f56-bc88-2e914f9ca241 ==============================
+[0m18:18:23.707232 [info ] [MainThread]: Running with dbt=1.10.8
+[0m18:18:23.709139 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'fail_fast': 'False', 'profiles_dir': '/home/airflow/.dbt', 'log_path': 'logs', 'version_check': 'True', 'debug': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'introspect': 'True', 'invocation_command': 'dbt debug', 'log_format': 'default', 'target_path': 'None', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m18:18:23.721019 [info ] [MainThread]: dbt version: 1.10.8
+[0m18:18:23.722953 [info ] [MainThread]: python version: 3.12.10
+[0m18:18:23.726161 [info ] [MainThread]: python path: /home/airflow/.local/bin/python
+[0m18:18:23.728191 [info ] [MainThread]: os info: Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.36
+[0m18:18:23.799630 [info ] [MainThread]: Using profiles dir at /home/airflow/.dbt
+[0m18:18:23.800976 [info ] [MainThread]: Using profiles.yml file at /home/airflow/.dbt/profiles.yml
+[0m18:18:23.802091 [info ] [MainThread]: Using dbt_project.yml file at /usr/local/airflow/dbt/dbt_project.yml
+[0m18:18:23.803633 [info ] [MainThread]: adapter type: postgres
+[0m18:18:23.804555 [info ] [MainThread]: adapter version: 1.9.1
+[0m18:18:23.806214 [info ] [MainThread]: Configuration:
+[0m18:18:23.807754 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m18:18:23.809614 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m18:18:23.811053 [info ] [MainThread]: Required dependencies:
+[0m18:18:23.812576 [debug] [MainThread]: Executing "git --help"
+[0m18:18:23.815134 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m18:18:23.816187 [info ] [MainThread]: Connection:
+[0m18:18:23.817455 [info ] [MainThread]:   host: airflow
+[0m18:18:23.818551 [info ] [MainThread]:   port: 5432
+[0m18:18:23.819512 [info ] [MainThread]:   user: dev
+[0m18:18:23.820359 [info ] [MainThread]:   database: airflow_dbt
+[0m18:18:23.821608 [info ] [MainThread]:   schema: public
+[0m18:18:23.823166 [info ] [MainThread]:   connect_timeout: 10
+[0m18:18:23.824818 [info ] [MainThread]:   role: None
+[0m18:18:23.827034 [info ] [MainThread]:   search_path: None
+[0m18:18:23.828296 [info ] [MainThread]:   keepalives_idle: 0
+[0m18:18:23.829369 [info ] [MainThread]:   sslmode: None
+[0m18:18:23.830807 [info ] [MainThread]:   sslcert: None
+[0m18:18:23.832100 [info ] [MainThread]:   sslkey: None
+[0m18:18:23.834006 [info ] [MainThread]:   sslrootcert: None
+[0m18:18:23.835143 [info ] [MainThread]:   application_name: dbt
+[0m18:18:23.836166 [info ] [MainThread]:   retries: 1
+[0m18:18:23.837700 [info ] [MainThread]: Registered adapter: postgres=1.9.1
+[0m18:18:23.924293 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m18:18:23.956435 [debug] [MainThread]: Using postgres connection "debug"
+[0m18:18:23.957582 [debug] [MainThread]: On debug: select 1 as id
+[0m18:18:23.958659 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m18:18:23.960378 [debug] [MainThread]: Postgres adapter: Got a retryable error when attempting to open a postgres connection.
+1 attempts remaining. Retrying in 0 seconds.
+Error:
+connection to server at "airflow" (172.18.0.5), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+[0m18:18:23.961921 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m18:18:23.962922 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m18:18:23.964132 [debug] [MainThread]: On debug: No close available on handle
+[0m18:18:23.965499 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m18:18:23.966670 [info ] [MainThread]: [31m3 checks failed:[0m
+[0m18:18:23.967673 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </usr/local/airflow/dbt/dbt_project.yml> not found
+
+[0m18:18:23.969054 [info ] [MainThread]: Error from git --help: User does not have permissions for this command: "git"
+
+[0m18:18:23.970318 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  connection to server at "airflow" (172.18.0.5), port 5432 failed: Connection refused
+  	Is the server running on that host and accepting TCP/IP connections?
+  
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m18:18:23.972824 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.35204026, "process_in_blocks": "0", "process_kernel_time": 0.229537, "process_mem_max_rss": "115580", "process_out_blocks": "0", "process_user_time": 2.58479}
+[0m18:18:23.974268 [debug] [MainThread]: Command `dbt debug` failed at 18:18:23.974045 after 0.35 seconds
+[0m18:18:23.975416 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m18:18:23.976801 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f0c370ec560>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f0c36a7af00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f0c36bf4230>]}
+[0m18:18:23.977906 [debug] [MainThread]: Flushing usage events
+[0m18:18:24.810522 [debug] [MainThread]: An error was encountered while trying to flush usage events

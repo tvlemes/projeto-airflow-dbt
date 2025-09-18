@@ -1,0 +1,110 @@
+version: '3.8'
+
+# Networks
+networks:
+  intranet_bridge:
+    driver: bridge
+
+services:
+
+  # MONGODB
+#   mongodb:
+#     image: mongo
+#     container_name: mongodb
+#     ports:
+#         - "27017:27017"
+#     networks:
+#         - stream-net
+
+  # MINIO
+  minio:
+    image: minio/minio
+    container_name: minio
+    environment:
+        MINIO_ROOT_USER: admin
+        MINIO_ROOT_PASSWORD: 12345678
+    ports:
+        - "9000:9000"
+        - "9001:9001"
+    command: server /data --console-address ":9001"
+    volumes:
+        - minio_data:/data
+    networks:
+        - intranet_bridge
+
+# POSTGRESQL
+  postgres:
+      image: postgres:12
+      hostname: postgres
+      container_name: postgres
+      environment:
+          - TZ=America/Araguaina
+          - POSTGRES_USER=airflow
+          - POSTGRES_PASSWORD=airflow
+          - POSTGRES_DB=airflow
+      volumes:
+          - ./minio_data:/datasets            
+      healthcheck:
+          test: ["CMD", "pg_isready", "-U", "airflow"]
+          interval: 5s
+          retries: 5
+      networks:
+          - intranet_bridge
+      deploy:
+          resources:
+              limits:
+                  memory: 500m
+
+                
+# PGADMIN
+  pgadmin:
+      image: dpage/pgadmin4
+      container_name: pgadmin
+      restart: always
+      hostname: pgadmin
+      environment:
+          - TZ=America/Araguaina
+          - PGADMIN_DEFAULT_EMAIL=lemes_vilarinho@yahoo.com.br
+          - PGADMIN_DEFAULT_PASSWORD=123
+      ports:
+          - "5050:80"
+      networks:
+          - intranet_bridge
+      deploy:
+          resources:
+              limits:
+                  memory: 500m
+        
+
+# AIRFLOW WEBSERVER
+  airflow:
+      image: thiago/airflow:2.11.0
+      restart: always
+      container_name: airflow
+      hostname: airflow
+      depends_on:
+          postgres:
+              condition: service_healthy
+      env_file:
+          - ./config/conf_airflow.env # Configuration Time Zone and SMTP
+          - ./config/var_dags.env # Confguring variables in DAGs
+      volumes:
+          - ./dags:/usr/local/airflow/dags
+          - ./storage:/usr/local/airflow/storage
+          - ./plugins:/usr/local/airflow/plugins
+          - ./config:/usr/local/airflow/config
+          - ./dbt_project:/usr/local/airflow/dbt
+          - ./jars:/usr/local/airflow/jars
+      ports:
+          - "8080:8080"
+      networks:
+          - intranet_bridge
+
+  # REDIS - PARA PRODUÇÃO
+#   redis:
+#         image: redis:7-alpine
+#         ports:
+#             - "6379:6379"
+
+volumes:
+    minio_data:
