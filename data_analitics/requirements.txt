@@ -1,0 +1,10 @@
+sqlalchemy==2.0.43
+pandas==2.3.2
+transformers
+torch
+reportlab
+tabulate
+psycopg2-binary
+python-dotenv
+accelerate
+huggingface_hub
